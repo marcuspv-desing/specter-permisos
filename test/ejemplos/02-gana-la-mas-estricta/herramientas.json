@@ -1,0 +1,14 @@
+[
+  {
+    "name": "mcp__correo__send_message"
+  },
+  {
+    "name": "mcp__correo__delete_message"
+  },
+  {
+    "name": "mcp__correo__search_messages"
+  },
+  {
+    "name": "mcp__correo__label_message"
+  }
+]

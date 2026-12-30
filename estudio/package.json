@@ -1,0 +1,7 @@
+{
+  "name": "specter-permisos-estudio",
+  "private": true,
+  "description": "Dependencias solo para repetir el estudio. La herramienta no las usa.",
+  "type": "module",
+  "dependencies": { "acorn": "8.15.0", "acorn-walk": "8.3.4" }
+}

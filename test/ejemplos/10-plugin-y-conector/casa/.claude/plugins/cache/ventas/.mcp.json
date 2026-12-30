@@ -1,0 +1,6 @@
+{
+  "chat": {
+    "type": "http",
+    "url": "https://chat.example/mcp"
+  }
+}

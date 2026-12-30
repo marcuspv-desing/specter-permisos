@@ -1,0 +1,25 @@
+{
+  "codigo": 1,
+  "modo": "default",
+  "conexiones": {
+    "correo": "usuario activa"
+  },
+  "herramientas": {
+    "correo/send_message": "pregunta envía",
+    "correo/delete_message": "bloqueada borra",
+    "correo/search_messages": "entra lee",
+    "correo/label_message": "entra modifica"
+  },
+  "problemas": [
+    "entra-sin-preguntar"
+  ],
+  "propuesta": [
+    "mcp__correo__label_message",
+    "Skill(mcp__correo__*)"
+  ],
+  "texto": [
+    "Se conecta por internet a: correo.example",
+    "cabecera X-Api-Key",
+    "cambia (1)"
+  ]
+}

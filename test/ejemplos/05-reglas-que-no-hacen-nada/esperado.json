@@ -1,0 +1,22 @@
+{
+  "codigo": 1,
+  "modo": "default",
+  "herramientas": {
+    "pagos/get_balance": "pregunta lee",
+    "pagos/refund": "pregunta envía",
+    "pagos/delete_customer": "pregunta borra"
+  },
+  "problemas": [
+    "regla-sin-efecto",
+    "regla-sin-efecto",
+    "regla-sin-efecto",
+    "regla-sin-efecto"
+  ],
+  "texto": [
+    "las mayúsculas cuentan",
+    "no admiten paréntesis"
+  ],
+  "noTexto": [
+    "Bash(ls)"
+  ]
+}

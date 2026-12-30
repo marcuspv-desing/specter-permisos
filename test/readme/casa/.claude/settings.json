@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "allow": ["mcp__archivos"],
+    "deny": ["mcp__claude_ai_Gmail__delete_draft"]
+  }
+}

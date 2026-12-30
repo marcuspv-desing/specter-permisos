@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "correo": {
+      "type": "http",
+      "url": "https://usuario:CLAVE-FALSA-02@correo.example/mcp/CLAVE-FALSA-02?k=CLAVE-FALSA-02",
+      "headers": {
+        "X-Api-Key": "CLAVE-FALSA-02"
+      }
+    }
+  }
+}

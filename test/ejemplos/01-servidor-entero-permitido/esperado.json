@@ -1,0 +1,23 @@
+{
+  "codigo": 1,
+  "modo": "default",
+  "conexiones": {
+    "github": "usuario activa"
+  },
+  "resto": {
+    "github": "entra"
+  },
+  "problemas": [
+    "entra-todo"
+  ],
+  "propuesta": [
+    "mcp__github__*",
+    "Skill(mcp__github__*)"
+  ],
+  "texto": [
+    "Arranca en tu equipo: npx @ejemplo/servidor-github (1 argumento oculto)",
+    "GITHUB_TOKEN",
+    "No se sabe qué herramientas ofrece",
+    "ENTRA SIN PREGUNTARTE"
+  ]
+}

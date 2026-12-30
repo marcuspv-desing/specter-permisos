@@ -1,0 +1,11 @@
+{
+  "allowManagedPermissionRulesOnly": true,
+  "permissions": {
+    "deny": [
+      "mcp__interna__drop_table"
+    ],
+    "ask": [
+      "mcp__interna__*"
+    ]
+  }
+}

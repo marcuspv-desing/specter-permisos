@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "plugins": {
+    "ventas@tienda": [
+      {
+        "scope": "user",
+        "installPath": "__CASA__/.claude/plugins/cache/ventas"
+      }
+    ],
+    "viejo@tienda": [
+      {
+        "scope": "user",
+        "installPath": "__CASA__/.claude/plugins/cache/viejo"
+      }
+    ]
+  }
+}

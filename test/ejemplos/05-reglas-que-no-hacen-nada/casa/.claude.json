@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pagos": {
+      "type": "stdio",
+      "command": "servidor-pagos"
+    }
+  }
+}

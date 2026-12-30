@@ -1,0 +1,29 @@
+[
+  {
+    "name": "mcp__archivos__delete_file",
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "mcp__archivos__remove_folder",
+    "annotations": {
+      "destructiveHint": false
+    }
+  },
+  {
+    "name": "mcp__archivos__read_file",
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "mcp__archivos__cosa",
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "mcp__archivos__write_file"
+  }
+]

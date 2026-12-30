@@ -1,0 +1,8 @@
+{
+  "name": "specter-permisos",
+  "description": "Permisos de las conexiones de Claude Code, explicados claro. Por Specter Control.",
+  "owner": { "name": "Specter Control" },
+  "plugins": [
+    { "name": "specter-permisos", "source": "./", "description": "Explica qué puede hacer cada conexión de tu Claude Code, y qué entra sin preguntarte." }
+  ]
+}

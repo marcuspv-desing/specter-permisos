@@ -1,0 +1,27 @@
+{
+  "codigo": 1,
+  "modo": "default",
+  "conexiones": {
+    "chat": "usuario activa",
+    "plugin:ventas:base-de-datos": "plugin activa",
+    "claude_ai_Gmail": "conector activa"
+  },
+  "herramientas": {
+    "claude_ai_Gmail/send_message": "pregunta envía",
+    "claude_ai_Gmail/search_threads": "pregunta lee",
+    "plugin:ventas:base-de-datos/run_query": "entra ejecuta",
+    "plugin:ventas:base-de-datos/list_tables": "pregunta lee"
+  },
+  "problemas": [
+    "skills-sin-preguntar",
+    "entra-sin-preguntar"
+  ],
+  "texto": [
+    "conector de claude.ai",
+    "la trae un plugin"
+  ],
+  "noTexto": [
+    "plugin:ventas:chat",
+    "viejo"
+  ]
+}

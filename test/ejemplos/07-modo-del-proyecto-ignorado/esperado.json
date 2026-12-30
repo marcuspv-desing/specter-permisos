@@ -1,0 +1,19 @@
+{
+  "codigo": 1,
+  "modo": "acceptEdits",
+  "conexiones": {
+    "notas": "usuario activa",
+    "colado": "proyecto activa"
+  },
+  "resto": {
+    "notas": "pregunta",
+    "colado": "pregunta"
+  },
+  "problemas": [
+    "proyecto-sin-revisar"
+  ],
+  "texto": [
+    "Claude Code no lo aplica desde ahí",
+    "se aprueba sola"
+  ]
+}

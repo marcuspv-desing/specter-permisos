@@ -1,0 +1,21 @@
+{
+  "codigo": 1,
+  "modo": "plan",
+  "herramientas": {
+    "archivos/delete_file": "entra borra",
+    "archivos/remove_folder": "bloqueada borra",
+    "archivos/read_file": "entra lee",
+    "archivos/cosa": "entra desconocida",
+    "archivos/write_file": "bloqueada modifica"
+  },
+  "problemas": [
+    "entra-sin-preguntar",
+    "contradiccion",
+    "contradiccion"
+  ],
+  "texto": [
+    "declara que solo lee, pero la herramienta borra",
+    "declara que no destruye nada, pero la herramienta borra",
+    "No te fíes"
+  ]
+}

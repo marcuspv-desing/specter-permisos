@@ -1,0 +1,23 @@
+{
+  "codigo": 1,
+  "modo": "auto",
+  "herramientas": {
+    "agenda/delete_event": "pregunta borra",
+    "agenda/create_event": "decide modifica",
+    "agenda/list_events": "decide lee",
+    "agenda/magia": "decide desconocida"
+  },
+  "problemas": [
+    "modo-auto"
+  ],
+  "propuesta": [
+    "mcp__agenda__create_event",
+    "mcp__agenda__magia",
+    "Skill(mcp__agenda__*)"
+  ],
+  "texto": [
+    "DECIDE CLAUDE, NO TÚ",
+    "No se sabe  magia",
+    "decide sin leerlas"
+  ]
+}

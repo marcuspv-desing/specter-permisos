@@ -1,0 +1,16 @@
+{
+  "codigo": 0,
+  "modo": "default",
+  "conexiones": {
+    "tareas": "usuario activa",
+    "raro": "proyecto apagada",
+    "nuevo": "proyecto pendiente"
+  },
+  "problemas": [],
+  "texto": [
+    "PENDIENTE DE QUE LA APRUEBES",
+    "APAGADA",
+    "Claude no puede usarla",
+    "Hay otra con el mismo nombre"
+  ]
+}

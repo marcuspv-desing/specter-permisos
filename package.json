@@ -1,0 +1,12 @@
+{
+  "name": "specter-permisos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Explica qué puede leer, enviar, cambiar o borrar cada conexión de tu Claude Code, y qué entra sin preguntarte. Por Specter Control.",
+  "type": "module",
+  "bin": { "specter-permisos": "specter-permisos.js" },
+  "files": ["specter-permisos.js", "src", "skills", ".claude-plugin"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "license": "MIT"
+}

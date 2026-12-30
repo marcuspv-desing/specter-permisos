@@ -1,0 +1,13 @@
+{
+  "tools": [
+    {
+      "name": "mcp__pagos__get_balance"
+    },
+    {
+      "name": "mcp__pagos__refund"
+    },
+    {
+      "name": "mcp__pagos__delete_customer"
+    }
+  ]
+}

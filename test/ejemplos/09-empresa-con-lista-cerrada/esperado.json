@@ -1,0 +1,23 @@
+{
+  "codigo": 0,
+  "modo": "default",
+  "conexiones": {
+    "interna": "empresa activa"
+  },
+  "resto": {
+    "interna": "pregunta"
+  },
+  "herramientas": {
+    "interna/drop_table": "bloqueada borra"
+  },
+  "problemas": [],
+  "texto": [
+    "la pone tu empresa",
+    "solo permite sus propias reglas",
+    "no se cargan"
+  ],
+  "noTexto": [
+    "servidor-mio",
+    "delproyecto"
+  ]
+}

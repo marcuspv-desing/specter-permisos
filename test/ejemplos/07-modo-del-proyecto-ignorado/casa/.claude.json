@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "notas": {
+      "type": "stdio",
+      "command": "servidor-notas"
+    }
+  },
+  "projects": {
+    "__PROYECTO__": {
+      "hasTrustDialogAccepted": true
+    }
+  }
+}

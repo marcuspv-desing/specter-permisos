@@ -1,0 +1,262 @@
+{
+  "fecha": "2026-12-29",
+  "semilla": "specter-permisos-2026",
+  "totalEnNpm": 15791,
+  "marcoDescargado": 5000,
+  "descartes": {
+    "populares": {
+      "ninguna herramienta con nombre legible": 12,
+      "demasiado grande": 2,
+      "no parece un servidor MCP": 7,
+      "no se encontraron herramientas": 3,
+      "mismo código que otro ya elegido": 1
+    },
+    "azar": {
+      "ninguna herramienta con nombre legible": 6,
+      "no parece un servidor MCP": 7,
+      "no trae JavaScript legible": 2,
+      "no se encontraron herramientas": 4
+    }
+  },
+  "todos": {
+    "servidores": 50,
+    "herramientas": 2108,
+    "medianaPorServidor": 10,
+    "herramientasPorTipo": {
+      "desconocida": 615,
+      "lee": 707,
+      "modifica": 514,
+      "borra": 125,
+      "ejecuta": 110,
+      "envía": 37
+    },
+    "servidoresConAlgunaAnotacion": 33,
+    "servidoresConNombresSinLeer": 17,
+    "registrosConNombreSinLeer": 65,
+    "borrar": {
+      "servidoresQueLoOfrecen": 16,
+      "servidores": {
+        "lo declara en todas": 3,
+        "no declara en ninguna": 9,
+        "declara lo contrario en alguna": 0,
+        "mezcla o no se pudo leer": 4
+      },
+      "herramientas": {
+        "no se pudo leer": 63,
+        "no declara": 56,
+        "lo declara": 6
+      }
+    },
+    "enviar": {
+      "servidoresQueLoOfrecen": 12,
+      "servidores": {
+        "lo declara en todas": 1,
+        "no declara en ninguna": 6,
+        "declara lo contrario en alguna": 0,
+        "mezcla o no se pudo leer": 5
+      },
+      "herramientas": {
+        "no se pudo leer": 5,
+        "no declara": 26,
+        "lo declara": 6
+      }
+    },
+    "borrarOEnviar": {
+      "servidoresQueLoOfrecen": 20,
+      "servidores": {
+        "lo declara en todas": 3,
+        "no declara en ninguna": 11,
+        "declara lo contrario en alguna": 0,
+        "mezcla o no se pudo leer": 6
+      },
+      "herramientas": {
+        "no se pudo leer": 68,
+        "no declara": 82,
+        "lo declara": 12
+      }
+    }
+  },
+  "populares": {
+    "servidores": 25,
+    "herramientas": 1261,
+    "medianaPorServidor": 10,
+    "herramientasPorTipo": {
+      "desconocida": 393,
+      "lee": 411,
+      "modifica": 302,
+      "borra": 82,
+      "ejecuta": 49,
+      "envía": 24
+    },
+    "servidoresConAlgunaAnotacion": 19,
+    "servidoresConNombresSinLeer": 12,
+    "registrosConNombreSinLeer": 47,
+    "borrar": {
+      "servidoresQueLoOfrecen": 10,
+      "servidores": {
+        "lo declara en todas": 2,
+        "no declara en ninguna": 4,
+        "declara lo contrario en alguna": 0,
+        "mezcla o no se pudo leer": 4
+      },
+      "herramientas": {
+        "no se pudo leer": 63,
+        "no declara": 16,
+        "lo declara": 3
+      }
+    },
+    "enviar": {
+      "servidoresQueLoOfrecen": 6,
+      "servidores": {
+        "lo declara en todas": 0,
+        "no declara en ninguna": 2,
+        "declara lo contrario en alguna": 0,
+        "mezcla o no se pudo leer": 4
+      },
+      "herramientas": {
+        "no se pudo leer": 5,
+        "no declara": 19
+      }
+    },
+    "borrarOEnviar": {
+      "servidoresQueLoOfrecen": 11,
+      "servidores": {
+        "lo declara en todas": 2,
+        "no declara en ninguna": 4,
+        "declara lo contrario en alguna": 0,
+        "mezcla o no se pudo leer": 5
+      },
+      "herramientas": {
+        "no se pudo leer": 68,
+        "no declara": 35,
+        "lo declara": 3
+      }
+    }
+  },
+  "azar": {
+    "servidores": 25,
+    "herramientas": 847,
+    "medianaPorServidor": 8,
+    "herramientasPorTipo": {
+      "desconocida": 222,
+      "lee": 296,
+      "modifica": 212,
+      "borra": 43,
+      "ejecuta": 61,
+      "envía": 13
+    },
+    "servidoresConAlgunaAnotacion": 14,
+    "servidoresConNombresSinLeer": 5,
+    "registrosConNombreSinLeer": 18,
+    "borrar": {
+      "servidoresQueLoOfrecen": 6,
+      "servidores": {
+        "lo declara en todas": 1,
+        "no declara en ninguna": 5,
+        "declara lo contrario en alguna": 0,
+        "mezcla o no se pudo leer": 0
+      },
+      "herramientas": {
+        "no declara": 40,
+        "lo declara": 3
+      }
+    },
+    "enviar": {
+      "servidoresQueLoOfrecen": 6,
+      "servidores": {
+        "lo declara en todas": 1,
+        "no declara en ninguna": 4,
+        "declara lo contrario en alguna": 0,
+        "mezcla o no se pudo leer": 1
+      },
+      "herramientas": {
+        "no declara": 7,
+        "lo declara": 6
+      }
+    },
+    "borrarOEnviar": {
+      "servidoresQueLoOfrecen": 9,
+      "servidores": {
+        "lo declara en todas": 1,
+        "no declara en ninguna": 7,
+        "declara lo contrario en alguna": 0,
+        "mezcla o no se pudo leer": 1
+      },
+      "herramientas": {
+        "no declara": 47,
+        "lo declara": 9
+      }
+    }
+  },
+  "conRevisionManual": {
+    "todos": {
+      "clasificadasComoBorraOEnvia": 162,
+      "malClasificadas": {
+        "borra": 2,
+        "envía": 12
+      },
+      "clasificadas": {
+        "borra": 125,
+        "envía": 37
+      },
+      "servidoresQueLoOfrecen": 19,
+      "servidores": {
+        "lo declara en todas": 6,
+        "lo declara en algunas": 2,
+        "no declara en ninguna": 11,
+        "declara lo contrario en alguna": 0,
+        "sin resolver": 0
+      },
+      "herramientas": {
+        "lo declara": 76,
+        "no declara": 72
+      }
+    },
+    "populares": {
+      "clasificadasComoBorraOEnvia": 106,
+      "malClasificadas": {
+        "borra": 2,
+        "envía": 12
+      },
+      "clasificadas": {
+        "borra": 82,
+        "envía": 24
+      },
+      "servidoresQueLoOfrecen": 10,
+      "servidores": {
+        "lo declara en todas": 5,
+        "lo declara en algunas": 1,
+        "no declara en ninguna": 4,
+        "declara lo contrario en alguna": 0,
+        "sin resolver": 0
+      },
+      "herramientas": {
+        "lo declara": 67,
+        "no declara": 25
+      }
+    },
+    "azar": {
+      "clasificadasComoBorraOEnvia": 56,
+      "malClasificadas": {
+        "borra": 0,
+        "envía": 0
+      },
+      "clasificadas": {
+        "borra": 43,
+        "envía": 13
+      },
+      "servidoresQueLoOfrecen": 9,
+      "servidores": {
+        "lo declara en todas": 1,
+        "lo declara en algunas": 1,
+        "no declara en ninguna": 7,
+        "declara lo contrario en alguna": 0,
+        "sin resolver": 0
+      },
+      "herramientas": {
+        "no declara": 47,
+        "lo declara": 9
+      }
+    }
+  }
+}

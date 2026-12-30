@@ -1,0 +1,7 @@
+{
+  "name": "specter-permisos",
+  "version": "0.1.0",
+  "description": "Explica qué puede leer, enviar, cambiar o borrar cada conexión de tu Claude Code, y qué entra sin preguntarte.",
+  "author": { "name": "Specter Control" },
+  "license": "MIT"
+}

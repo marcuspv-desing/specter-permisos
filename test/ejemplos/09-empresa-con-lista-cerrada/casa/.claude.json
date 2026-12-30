@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mia": {
+      "type": "stdio",
+      "command": "servidor-mio"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__*",
+      "mcp__*__get_balance",
+      "mcp__pagos__refund(monto:10)",
+      "Bash(ls)"
+    ],
+    "deny": [
+      "mcp__PAGOS__delete_customer"
+    ]
+  }
+}

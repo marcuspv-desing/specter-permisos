@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "github": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@ejemplo/servidor-github",
+        "--token",
+        "CLAVE-FALSA-01"
+      ],
+      "env": {
+        "GITHUB_TOKEN": "CLAVE-FALSA-01"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "datos": {
+      "type": "stdio",
+      "command": "programa-usuario"
+    }
+  },
+  "projects": {
+    "__PROYECTO__": {
+      "mcpServers": {
+        "datos": {
+          "type": "stdio",
+          "command": "programa-local"
+        }
+      },
+      "enabledMcpjsonServers": [
+        "datos"
+      ]
+    }
+  }
+}

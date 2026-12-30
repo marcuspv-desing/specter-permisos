@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tareas": {
+      "type": "stdio",
+      "command": "programa-usuario"
+    }
+  }
+}

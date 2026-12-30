@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "archivos": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "servidor-archivos", "/home/ana/facturas"],
+      "env": { "CLAVE_API": "no-se-muestra" }
+    }
+  }
+}

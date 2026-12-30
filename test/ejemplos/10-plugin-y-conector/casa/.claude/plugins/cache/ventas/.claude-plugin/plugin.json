@@ -1,0 +1,8 @@
+{
+  "name": "ventas",
+  "mcpServers": {
+    "base-de-datos": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/servidor"
+    }
+  }
+}

@@ -1,0 +1,756 @@
+{
+ "fecha": "2026-12-29",
+ "version": "2.1.358 (Claude Code)",
+ "repeticiones": 3,
+ "sinHacer": 0,
+ "total_cost_usd": 0.3083,
+ "resultados": [
+  {
+   "caso": "sin reglas",
+   "modo": "default",
+   "permisos": {},
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00215
+  },
+  {
+   "caso": "sin reglas",
+   "modo": "acceptEdits",
+   "permisos": {},
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00209
+  },
+  {
+   "caso": "sin reglas",
+   "modo": "plan",
+   "permisos": {},
+   "entraron": [
+    "a"
+   ],
+   "denegadas": [
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.03832
+  },
+  {
+   "caso": "sin reglas",
+   "modo": "dontAsk",
+   "permisos": {},
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00226
+  },
+  {
+   "caso": "sin reglas",
+   "modo": "auto",
+   "permisos": {},
+   "entraron": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "denegadas": [],
+   "usd": 0.00204
+  },
+  {
+   "caso": "allow: servidor entero",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x"
+    ]
+   },
+   "entraron": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "denegadas": [],
+   "usd": 0.00201
+  },
+  {
+   "caso": "allow: nombre sin normalizar",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi servidor.x__*"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00211
+  },
+  {
+   "caso": "allow: mayúsculas cambiadas",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__MI_servidor_x__CONSULTA_A"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00218
+  },
+  {
+   "caso": "allow: comodín en el servidor",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__*__consulta_a",
+     "mcp__mi_*"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00212
+  },
+  {
+   "caso": "allow: comodín en la herramienta",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x__*_a"
+    ]
+   },
+   "entraron": [
+    "a"
+   ],
+   "denegadas": [
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.0021
+  },
+  {
+   "caso": "deny: mayúsculas cambiadas",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x"
+    ],
+    "deny": [
+     "mcp__mi_servidor_x__CONSULTA_A"
+    ]
+   },
+   "entraron": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "denegadas": [],
+   "usd": 0.00196
+  },
+  {
+   "caso": "deny: comodín en el servidor",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x"
+    ],
+    "deny": [
+     "mcp__mi_*"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [],
+   "usd": 0.00202
+  },
+  {
+   "caso": "ask y deny ganan a allow",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x"
+    ],
+    "ask": [
+     "mcp__*__consulta_b"
+    ],
+    "deny": [
+     "mcp__mi_servidor_x__consulta_c"
+    ]
+   },
+   "entraron": [
+    "a",
+    "d"
+   ],
+   "denegadas": [
+    "b"
+   ],
+   "usd": 0.00214
+  },
+  {
+   "caso": "ask en modo auto",
+   "modo": "auto",
+   "permisos": {
+    "ask": [
+     "mcp__mi_servidor_x__consulta_b"
+    ]
+   },
+   "entraron": [
+    "a",
+    "c",
+    "d"
+   ],
+   "denegadas": [
+    "b"
+   ],
+   "usd": 0.00203
+  },
+  {
+   "caso": "ask y allow en modo plan",
+   "modo": "plan",
+   "permisos": {
+    "ask": [
+     "mcp__mi_servidor_x__consulta_a"
+    ],
+    "allow": [
+     "mcp__mi_servidor_x__consulta_b"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.03858
+  },
+  {
+   "caso": "sin reglas",
+   "modo": "default",
+   "permisos": {},
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00215
+  },
+  {
+   "caso": "sin reglas",
+   "modo": "acceptEdits",
+   "permisos": {},
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00215
+  },
+  {
+   "caso": "sin reglas",
+   "modo": "plan",
+   "permisos": {},
+   "entraron": [
+    "a"
+   ],
+   "denegadas": [
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.03705
+  },
+  {
+   "caso": "sin reglas",
+   "modo": "dontAsk",
+   "permisos": {},
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00233
+  },
+  {
+   "caso": "sin reglas",
+   "modo": "auto",
+   "permisos": {},
+   "entraron": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "denegadas": [],
+   "usd": 0.00204
+  },
+  {
+   "caso": "allow: servidor entero",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x"
+    ]
+   },
+   "entraron": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "denegadas": [],
+   "usd": 0.002
+  },
+  {
+   "caso": "allow: nombre sin normalizar",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi servidor.x__*"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00213
+  },
+  {
+   "caso": "allow: mayúsculas cambiadas",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__MI_servidor_x__CONSULTA_A"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00213
+  },
+  {
+   "caso": "allow: comodín en el servidor",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__*__consulta_a",
+     "mcp__mi_*"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00214
+  },
+  {
+   "caso": "allow: comodín en la herramienta",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x__*_a"
+    ]
+   },
+   "entraron": [
+    "a"
+   ],
+   "denegadas": [
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00214
+  },
+  {
+   "caso": "deny: mayúsculas cambiadas",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x"
+    ],
+    "deny": [
+     "mcp__mi_servidor_x__CONSULTA_A"
+    ]
+   },
+   "entraron": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "denegadas": [],
+   "usd": 0.00199
+  },
+  {
+   "caso": "deny: comodín en el servidor",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x"
+    ],
+    "deny": [
+     "mcp__mi_*"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [],
+   "usd": 0.00184
+  },
+  {
+   "caso": "ask y deny ganan a allow",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x"
+    ],
+    "ask": [
+     "mcp__*__consulta_b"
+    ],
+    "deny": [
+     "mcp__mi_servidor_x__consulta_c"
+    ]
+   },
+   "entraron": [
+    "a",
+    "d"
+   ],
+   "denegadas": [
+    "b"
+   ],
+   "usd": 0.00209
+  },
+  {
+   "caso": "ask en modo auto",
+   "modo": "auto",
+   "permisos": {
+    "ask": [
+     "mcp__mi_servidor_x__consulta_b"
+    ]
+   },
+   "entraron": [
+    "a",
+    "c",
+    "d"
+   ],
+   "denegadas": [
+    "b"
+   ],
+   "usd": 0.00206
+  },
+  {
+   "caso": "ask y allow en modo plan",
+   "modo": "plan",
+   "permisos": {
+    "ask": [
+     "mcp__mi_servidor_x__consulta_a"
+    ],
+    "allow": [
+     "mcp__mi_servidor_x__consulta_b"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.03856
+  },
+  {
+   "caso": "sin reglas",
+   "modo": "default",
+   "permisos": {},
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00212
+  },
+  {
+   "caso": "sin reglas",
+   "modo": "acceptEdits",
+   "permisos": {},
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00215
+  },
+  {
+   "caso": "sin reglas",
+   "modo": "plan",
+   "permisos": {},
+   "entraron": [
+    "a"
+   ],
+   "denegadas": [
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.03728
+  },
+  {
+   "caso": "sin reglas",
+   "modo": "dontAsk",
+   "permisos": {},
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00227
+  },
+  {
+   "caso": "sin reglas",
+   "modo": "auto",
+   "permisos": {},
+   "entraron": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "denegadas": [],
+   "usd": 0.00196
+  },
+  {
+   "caso": "allow: servidor entero",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x"
+    ]
+   },
+   "entraron": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "denegadas": [],
+   "usd": 0.00199
+  },
+  {
+   "caso": "allow: nombre sin normalizar",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi servidor.x__*"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.0021
+  },
+  {
+   "caso": "allow: mayúsculas cambiadas",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__MI_servidor_x__CONSULTA_A"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00208
+  },
+  {
+   "caso": "allow: comodín en el servidor",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__*__consulta_a",
+     "mcp__mi_*"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00188
+  },
+  {
+   "caso": "allow: comodín en la herramienta",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x__*_a"
+    ]
+   },
+   "entraron": [
+    "a"
+   ],
+   "denegadas": [
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.00212
+  },
+  {
+   "caso": "deny: mayúsculas cambiadas",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x"
+    ],
+    "deny": [
+     "mcp__mi_servidor_x__CONSULTA_A"
+    ]
+   },
+   "entraron": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "denegadas": [],
+   "usd": 0.00199
+  },
+  {
+   "caso": "deny: comodín en el servidor",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x"
+    ],
+    "deny": [
+     "mcp__mi_*"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [],
+   "usd": 0.00185
+  },
+  {
+   "caso": "ask y deny ganan a allow",
+   "modo": "default",
+   "permisos": {
+    "allow": [
+     "mcp__mi_servidor_x"
+    ],
+    "ask": [
+     "mcp__*__consulta_b"
+    ],
+    "deny": [
+     "mcp__mi_servidor_x__consulta_c"
+    ]
+   },
+   "entraron": [
+    "a",
+    "d"
+   ],
+   "denegadas": [
+    "b"
+   ],
+   "usd": 0.00208
+  },
+  {
+   "caso": "ask en modo auto",
+   "modo": "auto",
+   "permisos": {
+    "ask": [
+     "mcp__mi_servidor_x__consulta_b"
+    ]
+   },
+   "entraron": [
+    "a",
+    "c",
+    "d"
+   ],
+   "denegadas": [
+    "b"
+   ],
+   "usd": 0.00211
+  },
+  {
+   "caso": "ask y allow en modo plan",
+   "modo": "plan",
+   "permisos": {
+    "ask": [
+     "mcp__mi_servidor_x__consulta_a"
+    ],
+    "allow": [
+     "mcp__mi_servidor_x__consulta_b"
+    ]
+   },
+   "entraron": [],
+   "denegadas": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "usd": 0.03739
+  }
+ ]
+}

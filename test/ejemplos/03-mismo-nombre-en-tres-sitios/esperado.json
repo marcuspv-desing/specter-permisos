@@ -1,0 +1,19 @@
+{
+  "codigo": 0,
+  "modo": "default",
+  "conexiones": {
+    "datos": "local activa"
+  },
+  "resto": {
+    "datos": "pregunta"
+  },
+  "problemas": [],
+  "texto": [
+    "programa-local",
+    "no la del mismo nombre que viene con el proyecto y tuya, en todos tus proyectos"
+  ],
+  "noTexto": [
+    "programa-usuario",
+    "programa-proyecto"
+  ]
+}

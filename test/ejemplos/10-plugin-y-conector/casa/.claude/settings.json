@@ -1,0 +1,13 @@
+{
+  "enabledPlugins": {
+    "ventas@tienda": true,
+    "viejo@tienda": false
+  },
+  "permissions": {
+    "allow": [
+      "mcp__plugin_ventas_base-de-datos__run_query",
+      "Skill(mcp__chat__*)",
+      "Skill(mcp__claude_ai_Gmail__*)"
+    ]
+  }
+}

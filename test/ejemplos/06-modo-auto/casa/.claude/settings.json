@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "defaultMode": "auto",
+    "ask": [
+      "mcp__agenda__delete_event"
+    ]
+  }
+}

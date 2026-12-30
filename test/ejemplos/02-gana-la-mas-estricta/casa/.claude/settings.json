@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__correo__*"
+    ],
+    "ask": [
+      "mcp__correo__send_*"
+    ]
+  }
+}

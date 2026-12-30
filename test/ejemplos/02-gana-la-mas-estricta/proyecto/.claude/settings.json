@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__*__delete_message"
+    ]
+  }
+}

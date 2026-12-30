@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "tareas": {
+      "type": "stdio",
+      "command": "programa-proyecto"
+    },
+    "raro": {
+      "type": "stdio",
+      "command": "programa-raro"
+    },
+    "nuevo": {
+      "type": "stdio",
+      "command": "programa-nuevo"
+    }
+  }
+}
